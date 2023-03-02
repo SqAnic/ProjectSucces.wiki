@@ -11,5 +11,5 @@
 Роли: /// руководитель проекта, команда разработки, команда тестировщиков, документоведы.
 
 Связь с руководителем проекта ///> 
-Telegramm - @SqAnic
-Mail - egor.sorokin2004@mail.ru 
+* Telegramm - @SqAnic
+* Mail - egor.sorokin2004@mail.ru 
