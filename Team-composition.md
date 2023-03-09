@@ -1,8 +1,8 @@
 # [Сорокин Егор](https://github.com/SqAnic)
-## Роль:
+### Роль:разработчик 
 # [Волошин Александр](https://github.com/Lomalseba)
-## Роль:
+### Роль:разработчик
 # [Лесникова Мария](https://github.com/Mospolytech-InfSec-221/labs-cap1bar4)
-## Роль:
+### Роль:разработчик
 # [Ситушкин Ярослав](https://github.com/haplokion)
-## Роль:
+### Роль:разработчик
