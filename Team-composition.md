@@ -1,4 +1,4 @@
-# Сорокин Егор
+# [Сорокин Егор](https://github.com/SqAnic)
 ## Роль:
 # [Волошин Александр](https://github.com/Lomalseba)
 ## Роль:
