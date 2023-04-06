@@ -7,4 +7,4 @@
 
 # Диаграмма класса
 
-![/var/folders/f_/23sxlxjj2wndg9zgpctqqnbr0000gn/T/ru.keepcoder.Telegram/telegram-cloud-photo-size-2-5294399507561302144-x.jpg]
+![7](/var/folders/f_/23sxlxjj2wndg9zgpctqqnbr0000gn/T/ru.keepcoder.Telegram/telegram-cloud-photo-size-2-5294399507561302144-x.jpg)
