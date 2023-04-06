@@ -7,6 +7,6 @@
 
 # Диаграмма класса
 
-![](/var/folders/f_/23sxlxjj2wndg9zgpctqqnbr0000gn/T/ru.keepcoder.Telegram/telegram-cloud-photo-size-2-5294399507561302144-x.jpg)
+![Диаграмма класов](https://user-images.githubusercontent.com/87540513/230485357-573b8530-16f2-44a3-9dd9-71d85be80b0d.jpeg)
 
 
