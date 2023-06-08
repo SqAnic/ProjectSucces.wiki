@@ -7,6 +7,9 @@
 
 # Диаграмма класса
 
-![Диаграмма класов](https://user-images.githubusercontent.com/87540513/230485357-573b8530-16f2-44a3-9dd9-71d85be80b0d.jpeg)
+![Диаграмма классов](https://user-images.githubusercontent.com/87540513/230485357-573b8530-16f2-44a3-9dd9-71d85be80b0d.jpeg)
 
+# Диаграмма класса для Client
+
+![Диаграмма классов Client](https://github.com/SqAnic/ProjectSucces/assets/87540513/6e19bf07-da80-4420-b7f4-cea1db861767)
 
