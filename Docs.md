@@ -15,3 +15,5 @@
 
 #[TestCase - SuccesProject](https://docs.google.com/spreadsheets/d/1ckzczDrt0QhFu6UdFfSfAOJY47jhi7yD4FAqGdAyhXE/edit?usp=sharing)
 
+[Спецификация требований](Спецификация требований.doc)
+
