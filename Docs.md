@@ -13,5 +13,5 @@
 
 ![Диаграмма классов Client](https://github.com/SqAnic/ProjectSucces/assets/87540513/6e19bf07-da80-4420-b7f4-cea1db861767)
 
-#[TestCase - SuccesProject](https://docs.google.com/spreadsheets/d/1ckzczDrt0QhFu6UdFfSfAOJY47jhi7yD4FAqGdAyhXE/edit#gid=931679636)
+#[TestCase - SuccesProject](https://docs.google.com/spreadsheets/d/1ckzczDrt0QhFu6UdFfSfAOJY47jhi7yD4FAqGdAyhXE/edit?usp=sharing)
 
